@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inklight AI - Tattoo Stencil Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Inklight AI</h1>
+    <p>Turn your photos into tattoo-ready stencils</p>
+  </header>
+
+  <main>
+    <div class="upload-section">
+      <input type="file" id="imageUpload" accept="image/*">
+      <label for="imageUpload">Upload Image</label>
+    </div>
+
+    <div class="preview-container">
+      <div class="image-box">
+        <h3>Original</h3>
+        <img id="originalImage" src="" alt="Original Image">
+      </div>
+      <div class="image-box">
+        <h3>Stencil Preview</h3>
+        <canvas id="stencilCanvas"></canvas>
+      </div>
+    </div>
+
+    <div class="controls">
+      <label>Line Strength</label>
+      <input type="range" id="lineStrength" min="0" max="100" value="50">
+      <label>Tone Detail</label>
+      <input type="range" id="toneDetail" min="0" max="100" value="50">
+    </div>
+
+    <div class="buttons">
+      <button id="modeLine">Line Mode</button>
+      <button id="modeTone">Tone Mode</button>
+      <button id="modeCombined">Combined</button>
+    </div>
+
+    <div class="export">
+      <button id="exportPNG">Export PNG</button>
+      <button id="exportProcreate">Export Procreate</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
